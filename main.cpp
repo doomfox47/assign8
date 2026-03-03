@@ -1,5 +1,5 @@
-#include <iostream>
 #include "postNetFunctions.h"
+#include <iostream>
 using namespace std;
 
 int main()
