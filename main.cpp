@@ -4,5 +4,6 @@ using namespace std;
 
 int main()
 {
-  cout << doubleint(5) << endl;
+  int num = doubleint(5);
+  cout << num << endl;
 }
