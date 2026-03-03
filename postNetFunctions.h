@@ -1,6 +1,6 @@
-#ifndef FUNCTIONS_H 
+#ifndef FUNCTIONS_H
 #define FUNCTIONS_H
 
-int doubleint(int i);
+int doubleint();
 
 #endif
