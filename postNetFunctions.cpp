@@ -2,6 +2,6 @@
 using namespace std;
 int doubleint(int i)
 {
-  i *= 2;
-  return i;
+  int num = i * 2;
+  return num;
 }
